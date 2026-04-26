@@ -1,6 +1,6 @@
 # ✨ Chat Connect ✨
 
-<img width="1536" height="608" alt="chat" src="https://github.com/user-attachments/assets/76ef71b0-66b8-47b9-8446-d38d9ac64bd4" />
+<img width="884" height="388" alt="Screenshot 2026-04-27 011138" src="https://github.com/user-attachments/assets/f6a9bde7-d90d-40cc-ba70-f38896a7fa4e" />
 
 Chat Connect is a real-time chat application built with the MERN stack. It allows users to communicate with each other instantly, with features like one-on-one messaging, online status indicators, and more.
 
