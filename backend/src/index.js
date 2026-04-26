@@ -19,6 +19,7 @@ const __dirname = path.resolve();
 app.use(express.json({ limit: "50mb" })); // Increase the limit here
 app.use(express.urlencoded({ limit: "50mb", extended: true })); // Also for URL-encoded payloads
 app.use(cookieParser());
+
 app.use(
   cors({
     origin: "http://localhost:5173",
